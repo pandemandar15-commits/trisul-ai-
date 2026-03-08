@@ -1,0 +1,7 @@
+node_modules/
+ngrok.zip
+ngrok/
+.gitignore
+.DS_Store
+.env
+*.log

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Trisul AI Standalone</title>
+  <!-- react & react-dom from CDN -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <!-- Babel will transpile JSX in browser -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <style>
+    html, body, #root {height:100%;margin:0;padding:0;background:#03050a;color:#c2d0e0;font-family:IBM Plex Mono;}
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- load component code -->
+  <script type="text/babel" src="trisul-ai.jsx"></script>
+
+  <!-- render the app -->
+  <script type="text/babel">
+    ReactDOM.createRoot(document.getElementById('root')).render(<TrisulAI />);
+  </script>
+</body>
+</html>
